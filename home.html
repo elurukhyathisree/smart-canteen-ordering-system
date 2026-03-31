@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<<body>
+
+<!-- ✅ Navbar (keep as it is) -->
+<div class="navbar">
+  <a href="home.html">Home</a>
+  <a href="contact.html">Contact</a>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<h2>🍴 Menu</h2>
+
+<div class="menu">
+
+  <!-- 🍽 Idli -->
+  <div class="item">
+    <img src="c:\Users\Khyathi Sree\Downloads\idily.jpg">
+    <h3>Idli</h3>
+    <p>₹30</p>
+
+    <!-- ✅ ADD HERE -->
+    <div class="qty">
+      <button onclick="decrease('Idli',30)">−</button>
+      <span id="Idli-qty">0</span>
+      <button onclick="increase('Idli',30)">+</button>
+    </div>
+  </div>
+
+  <!-- 🥞 Dosa -->
+  <div class="item">
+    <img src="c:\Users\Khyathi Sree\Downloads\dosa.jpg">
+    <h3>Dosa</h3>
+    <p>₹50</p>
+
+    <div class="qty">
+      <button onclick="decrease('Dosa',50)">−</button>
+      <span id="Dosa-qty">0</span>
+      <button onclick="increase('Dosa',50)">+</button>
+    </div>
+  </div>
+
+</div>
+
+<!-- 🛒 Total -->
+<h3>Total ₹<span id="total">0</span></h3>
+
+<script src="script.js"></script>
+
+</body>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- ✅ HERE -->
+<body class="login-page">
+
+  <!-- ✅ AND HERE -->
+  <div class="login-container">
+    <h2>Login to CampusMate</h2>
+
+    <input type="text" id="username" placeholder="Enter your name">
+    <br><br>
+
+    <input type="text" id="rollnumber" placeholder="Enter your Roll Number">
+    <br><br>
+
+    <button onclick="login()">Login</button>
+  </div>
+
+<script>
+function login() {
+  let name = document.getElementById("username").value;
+
+  if (name === "") {
+    alert("Please enter your name");
+    return;
+  }
+
+  localStorage.setItem("user", name);
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
